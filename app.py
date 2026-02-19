@@ -71,8 +71,8 @@ def page_home():
 
     with col1:
         # Displaying logo.png (The blue gear/network icon)
-        if os.path.exists("logo.png"):
-            st.image("logo.png", width=700)
+        if os.path.exists("./icons/logo.png"):
+            st.image("./icons/logo.png", width=700)
         else:
             st.write("📂 (Image 'logo.png' not found)")
 
@@ -105,10 +105,10 @@ def page_about():
 
     # Displaying database.png (The database cylinder)
     st.write("") # Spacer
-    if os.path.exists("database.png"):
+    if os.path.exists("./icons/database.png"):
         col1, col2, col3 = st.columns([1,2,1])
         with col2:
-            st.image("database.png", use_container_width=True)
+            st.image("./icons/database.png", use_container_width=True)
     else:
         st.write("💾 (Image 'database.png' not found)")
 
@@ -153,8 +153,8 @@ def page_intelligent_query_assistance():
 
     with col2:
         # Displaying output.png (The magnifying glass/search icon)
-        if os.path.exists("output.png"):
-            st.image("output.png", width=600)
+        if os.path.exists("./icons/output.png"):
+            st.image("./icons/output.png", width=600)
         else:
             st.write("🤖 (Image 'output.png' not found)")
 
@@ -186,3 +186,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
