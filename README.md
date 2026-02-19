@@ -1,5 +1,9 @@
 # IntelliSQL 🔮
 
+
+https://github.com/user-attachments/assets/c1235590-e869-47c3-a993-937eab5ccdd8
+
+
 <div align="center">
   <h3>Watch the Demo</h3>
   <video src="./Demo/demo_video.mp4" width="100%" controls></video>
